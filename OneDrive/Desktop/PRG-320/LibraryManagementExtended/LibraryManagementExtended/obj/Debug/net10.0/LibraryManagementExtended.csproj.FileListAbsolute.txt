@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\bin\Debug\net10.0\LibraryManagementExtended.exe
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\bin\Debug\net10.0\LibraryManagementExtended.deps.json
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\bin\Debug\net10.0\LibraryManagementExtended.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\bin\Debug\net10.0\LibraryManagementExtended.dll
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\bin\Debug\net10.0\LibraryManagementExtended.pdb
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\obj\Debug\net10.0\LibraryManagementExtended.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\obj\Debug\net10.0\LibraryManagementExtended.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\obj\Debug\net10.0\LibraryManagementExtended.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\obj\Debug\net10.0\LibraryManagementExtended.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\obj\Debug\net10.0\LibraryManagementExtended.dll
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\obj\Debug\net10.0\refint\LibraryManagementExtended.dll
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\obj\Debug\net10.0\LibraryManagementExtended.pdb
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\obj\Debug\net10.0\LibraryManagementExtended.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\PRG-320\LibraryManagementExtended\LibraryManagementExtended\obj\Debug\net10.0\ref\LibraryManagementExtended.dll
